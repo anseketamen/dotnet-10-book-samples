@@ -1,1 +1,27 @@
-coming soon...（家帰ったらなる早で上げる）
+.NET 10本のコード部分
+
+* コアランタイム
+  * [System.Collections](./Samples/core-System.Collections.md)
+  * [System.Data](./Samples/core-System.Data.md)
+  * [System.Diagnostics](./Samples/core-System.Diagnostics.md)
+  * [System.Formats.Asn1](./Samples/core-System.Formats.Asn1.md)
+  * [System.Globalization](./Samples/core-System.Globalization.md)
+  * [System.IO.Compression](./Samples/core-System.IO.Compression.md)
+  * [System.IO](./Samples/core-System.IO.md)
+  * [System.Linq](./Samples/core-System.Linq.md)
+  * [System](./Samples/core-System.md)
+  * [System.Net.Http](./Samples/core-System.Net.Http.md)
+  * [System.Net](./Samples/core-System.Net.md)
+  * [System.Net.Mime](./Samples/core-System.Net.Mime.md)
+  * [System.Numerics](./Samples/core-System.Numerics.md)
+  * [System.Reflection.Metadata](./Samples/core-System.Reflection.Metadata.md)
+  * [System.Runtime.CompilerServices](./Samples/core-System.Runtime.CompilerServices.md)
+  * [System.Runtime.ExceptionServices](./Samples/core-System.Runtime.ExceptionServices.md)
+  * [System.Runtime.InteropServices](./Samples/core-System.Runtime.InteropServices.md)
+  * [System.Security.Claims](./Samples/core-System.Security.Claims.md)
+  * [System.Security.Cryptography](./Samples/core-System.Security.Cryptography.md)
+  * [System.Text.Json](./Samples/core-System.Text.Json.md)
+  * [System.Threading](./Samples/core-System.Threading.md)
+  * [System.Xml.Serialization](./Samples/core-System.Xml.Serialization.md)
+* [Windows Forms](./Samples/winforms.md)
+* [WPF](./Samples/wpf.md)
